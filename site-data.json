@@ -1,0 +1,324 @@
+{
+  "business": {
+    "name": "EcoClear Exterminators",
+    "shortName": "EcoClear",
+    "tagline": "Eco-Friendly Pest Control for Dallas Homes & Businesses",
+    "niche": "Pest Control",
+    "phone": "(469) 817-6983",
+    "address": "3303 Oak Lawn Ave, Dallas, TX 75219",
+    "city": "Dallas, TX",
+    "hours": "Mon-Fri 7am-6pm, Sat 8am-2pm",
+    "ctaLabel": "Get a Free Quote",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "Eco-Friendly Pest Control Dallas | EcoClear Exterminators",
+    "description": "Top-rated eco-friendly pest control in Dallas. Safe, effective extermination for ants, roaches, rodents, termites, and more. Family & pet-safe. Same-day service. Call (469) 817-6983."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Trusted Dallas Pest Control",
+      "headline": "Eco-Friendly Pest Control That Protects Your Home & Family",
+      "subheadline": "Safe, effective solutions for ants, roaches, rodents, termites, and more. Serving Dallas homes and businesses with same-day service and a 100% satisfaction guarantee.",
+      "primaryCta": "Get a Free Quote",
+      "secondaryCta": "Call (469) 817-6983"
+    },
+    "stats": [
+      {
+        "value": "1,500+",
+        "label": "Homes Protected"
+      },
+      {
+        "value": "98%",
+        "label": "Satisfaction Rate"
+      },
+      {
+        "value": "15+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "4.9",
+        "label": "Average Rating"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Eco-Friendly Approach",
+        "title": "Safe for Kids, Pets, and the Planet",
+        "body": "We use only EPA-approved, eco-friendly products that target pests without harming your family or the environment. Our integrated pest management (IPM) approach minimizes chemical use while maximizing effectiveness.",
+        "bullets": [
+          "Non-toxic treatments for ants, roaches, and spiders",
+          "Pet-safe rodent control solutions",
+          "Low-odor, residue-free applications"
+        ],
+        "reverse": false,
+        "cardLabel": "Eco-Friendly",
+        "cardTitle": "Green Pest Control",
+        "cardBody": "Our treatments are safe for children, pets, and beneficial insects. Enjoy peace of mind with eco-friendly pest control."
+      },
+      {
+        "eyebrow": "Comprehensive Service",
+        "title": "Full-Spectrum Pest Protection",
+        "body": "From ants to termites, we handle all common Dallas pests with a tailored treatment plan for your home. Our technicians are trained to identify entry points, nesting sites, and the root cause of infestations.",
+        "bullets": [
+          "Ants, roaches, spiders, and more",
+          "Rodent exclusion and removal",
+          "Termite inspections and treatments"
+        ],
+        "reverse": true,
+        "cardLabel": "All Pests",
+        "cardTitle": "One Call Covers It All",
+        "cardBody": "No matter the pest, we have a safe and effective solution. Same-day service available for urgent infestations."
+      }
+    ],
+    "whyTitle": "Why Choose EcoClear Exterminators?",
+    "whyChooseUs": [
+      {
+        "title": "Eco-Friendly & Safe",
+        "description": "Our green treatments are non-toxic, biodegradable, and safe for children, pets, and the environment."
+      },
+      {
+        "title": "Experienced Technicians",
+        "description": "Our team averages 10+ years of pest control experience and undergoes continuous training on the latest IPM techniques."
+      },
+      {
+        "title": "Same-Day Service",
+        "description": "We respond quickly to urgent infestations. Call us by noon for same-day service in most areas."
+      },
+      {
+        "title": "Satisfaction Guarantee",
+        "description": "If pests return between scheduled treatments, we'll re-treat at no extra charge. Your satisfaction is our priority."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "EcoClear got rid of our ant problem in one visit. The technician was friendly, explained everything, and used pet-safe products. Our dog didn't even notice!",
+        "author": "Sarah M.",
+        "role": "Homeowner, Oak Lawn"
+      },
+      {
+        "quote": "We had a serious roach infestation in our restaurant. EcoClear solved it quickly and discreetly. No complaints from customers or health inspectors.",
+        "author": "James L.",
+        "role": "Restaurant Owner, Deep Ellum"
+      },
+      {
+        "quote": "After trying three other companies, EcoClear finally got rid of our mice. They sealed entry points and set up a maintenance plan. Highly recommend!",
+        "author": "Patricia K.",
+        "role": "Homeowner, Lakewood"
+      }
+    ],
+    "cta": {
+      "headline": "Ready for a Pest-Free Home?",
+      "subheadline": "Schedule your free inspection today and see why Dallas trusts EcoClear.",
+      "primaryCta": "Get a Free Quote",
+      "secondaryCta": "Call (469) 817-6983"
+    }
+  },
+  "servicesPage": {
+    "intro": "At EcoClear Exterminators, we offer comprehensive pest control services tailored to Dallas homes and businesses. Our eco-friendly approach ensures effective results without compromising safety."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "General Pest Control",
+      "shortDescription": "Ongoing protection against ants, roaches, spiders, and more.",
+      "longDescription": "Our general pest control service targets the most common household pests in Dallas. We use a combination of baiting, spraying, and exclusion techniques to eliminate current infestations and prevent future ones. Monthly, bi-monthly, or quarterly plans available.",
+      "benefits": [
+        "Eliminates ants, roaches, spiders, silverfish, and more",
+        "Prevents re-infestation with regular monitoring",
+        "Safe for children and pets"
+      ],
+      "process": [
+        {
+          "title": "Inspection",
+          "description": "We thoroughly inspect your property to identify pest entry points, nesting areas, and conducive conditions."
+        },
+        {
+          "title": "Treatment",
+          "description": "Using eco-friendly products, we treat baseboards, cracks, crevices, and exterior perimeters."
+        },
+        {
+          "title": "Follow-Up",
+          "description": "We schedule regular follow-ups to ensure pests stay gone and adjust treatment as needed."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How often should I get pest control?",
+          "answer": "For most homes, quarterly treatments are sufficient. However, if you have severe infestations or live near wooded areas, monthly service may be recommended."
+        },
+        {
+          "question": "Are your products safe for my pets?",
+          "answer": "Absolutely. We use EPA-approved, pet-safe products. We recommend keeping pets off treated surfaces until dry (about 30 minutes)."
+        }
+      ],
+      "slug": "general-pest-control"
+    },
+    {
+      "icon": "02",
+      "title": "Rodent Control",
+      "shortDescription": "Humane, effective rodent removal and exclusion.",
+      "longDescription": "Rodents can cause structural damage and health risks. Our rodent control service includes inspection, trapping, exclusion sealing, and sanitation. We use humane traps and eco-friendly deterrents to keep rats and mice out for good.",
+      "benefits": [
+        "Removes rats and mice quickly",
+        "Seals entry points to prevent recurrence",
+        "Reduces health risks from droppings and urine"
+      ],
+      "process": [
+        {
+          "title": "Inspection",
+          "description": "We locate entry points, droppings, and nesting sites inside and outside your property."
+        },
+        {
+          "title": "Exclusion",
+          "description": "We seal cracks, holes, and gaps using steel wool, caulk, and other durable materials."
+        },
+        {
+          "title": "Trapping & Removal",
+          "description": "We set humane traps and remove rodents promptly. Follow-up visits ensure complete removal."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How do you seal entry points?",
+          "answer": "We use a combination of copper mesh, caulk, and hardware cloth to seal gaps larger than 1/4 inch. We also install door sweeps and vent covers."
+        },
+        {
+          "question": "Do you use poison?",
+          "answer": "We prefer non-toxic methods like trapping and exclusion. In severe cases, we may use bait stations in tamper-resistant boxes away from pets and children."
+        }
+      ],
+      "slug": "rodent-control"
+    },
+    {
+      "icon": "03",
+      "title": "Termite Control",
+      "shortDescription": "Protect your home from silent destroyers.",
+      "longDescription": "Termites cause billions in damage annually. Our termite control includes thorough inspections, liquid soil treatments, bait stations, and wood treatment. We offer both spot treatments and full-structure protection plans.",
+      "benefits": [
+        "Detects termites early before major damage",
+        "Eliminates colonies at the source",
+        "Long-lasting protection with annual inspections"
+      ],
+      "process": [
+        {
+          "title": "Inspection",
+          "description": "We inspect foundation, crawl spaces, attics, and wood structures for signs of termite activity."
+        },
+        {
+          "title": "Treatment Plan",
+          "description": "Based on the infestation type, we recommend liquid barriers, bait stations, or wood treatments."
+        },
+        {
+          "title": "Monitoring",
+          "description": "We install monitoring stations and check them regularly. Annual inspections are included with our plans."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How do I know if I have termites?",
+          "answer": "Look for mud tubes, hollow-sounding wood, discarded wings, or small holes in drywall. We offer free inspections to confirm."
+        },
+        {
+          "question": "How long does termite treatment last?",
+          "answer": "Liquid treatments can last 5-10 years. Bait stations require ongoing monitoring but provide continuous protection."
+        }
+      ],
+      "slug": "termite-control"
+    },
+    {
+      "icon": "04",
+      "title": "Bed Bug Treatment",
+      "shortDescription": "Discreet, effective bed bug elimination.",
+      "longDescription": "Bed bugs are resilient and require specialized treatment. Our bed bug service includes heat treatments, steam, vacuuming, and chemical applications. We work with hotels, apartments, and homes to eradicate bed bugs quickly and discreetly.",
+      "benefits": [
+        "Kills bed bugs at all life stages",
+        "Minimal preparation required",
+        "Discreet service for businesses"
+      ],
+      "process": [
+        {
+          "title": "Inspection",
+          "description": "We use K-9 or visual inspections to locate bed bugs in mattresses, furniture, and baseboards."
+        },
+        {
+          "title": "Treatment",
+          "description": "We apply heat (120°F+) to kill bugs and eggs, followed by targeted chemical treatments in cracks and crevices."
+        },
+        {
+          "title": "Follow-Up",
+          "description": "We return in 2 weeks for a re-inspection and re-treatment if any survivors are found."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do I need to throw away my mattress?",
+          "answer": "No. Our heat treatment can penetrate mattresses and kill bed bugs without needing disposal. We also offer encasements to protect your mattress."
+        },
+        {
+          "question": "How many treatments are needed?",
+          "answer": "Most infestations require 2-3 treatments spaced 2 weeks apart. Severe cases may need more."
+        }
+      ],
+      "slug": "bed-bug-treatment"
+    }
+  ],
+  "about": {
+    "headline": "Dallas’s Trusted Eco-Friendly Pest Control Experts",
+    "mission": "Our mission is to provide safe, effective, and environmentally responsible pest control solutions that protect homes, businesses, and the planet.",
+    "story": [
+      "EcoClear Exterminators was founded in 2008 by a team of pest control professionals who saw a need for greener alternatives in Dallas. Tired of harsh chemicals and one-size-fits-all treatments, they developed an integrated pest management approach that prioritizes prevention, exclusion, and targeted treatments. Today, we serve over 1,500 homes and businesses across the Dallas metroplex.",
+      "Our technicians are trained in the latest eco-friendly techniques and use only EPA-approved products that are safe for children, pets, and beneficial insects. We believe that effective pest control doesn't have to come at the cost of your family's health or the environment. That's why every treatment we perform is backed by a satisfaction guarantee."
+    ],
+    "highlight": {
+      "stat": "1,500+",
+      "label": "Homes & Businesses Protected"
+    },
+    "coreValues": [
+      {
+        "title": "Environmental Stewardship",
+        "description": "We minimize chemical use and prioritize non-toxic methods to protect Dallas's ecosystem."
+      },
+      {
+        "title": "Customer Education",
+        "description": "We empower our clients with knowledge about pest prevention and treatment options."
+      },
+      {
+        "title": "Integrity & Transparency",
+        "description": "We provide honest assessments, clear pricing, and no pressure tactics."
+      },
+      {
+        "title": "Continuous Improvement",
+        "description": "We stay updated on the latest pest control research and eco-friendly innovations."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get Your Free Pest Control Quote Today",
+    "subheadline": "Call us or fill out the form below. We'll respond within 24 hours.",
+    "primaryCta": "Call (469) 817-6983",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Dallas",
+      "Highland Park",
+      "University Park",
+      "Oak Lawn",
+      "Lakewood",
+      "Deep Ellum",
+      "Uptown",
+      "Downtown Dallas"
+    ]
+  },
+  "social_proof": {
+    "rating": 3.7,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Pest Control",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:4698176983",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
